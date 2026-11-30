@@ -49,8 +49,8 @@ Output: 4
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.9 MB (beats 51.91%)  
-**Submitted:** 2026-11-30T16:08:51.932Z  
+**Memory:** 8.9 MB (beats 25.78%)  
+**Submitted:** 2026-11-30T16:10:43.668Z  
 
 ```c
 //SEARCH INSERT POSITION//
